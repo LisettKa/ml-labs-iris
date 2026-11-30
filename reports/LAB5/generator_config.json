@@ -1,0 +1,11 @@
+{
+  "mode": "similar",
+  "n_samples": 150,
+  "random_state": 42,
+  "drift": {
+    "shift_mean": 0.0,
+    "class_balance": 1.0,
+    "label_flip_rate": 0.0
+  },
+  "target_col": "target"
+}
