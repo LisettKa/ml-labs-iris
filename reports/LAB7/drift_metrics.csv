@@ -1,0 +1,13 @@
+stream,window,drift_share,drift_detected
+clean,0,0.0,False
+clean,1,0.0,False
+clean,2,0.0,False
+clean,3,0.0,False
+clean,4,0.0,False
+clean,5,0.0,False
+shift,0,0.75,True
+shift,1,0.75,True
+shift,2,1.0,True
+shift,3,0.75,True
+shift,4,0.75,True
+shift,5,0.75,True
