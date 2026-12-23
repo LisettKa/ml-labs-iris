@@ -1,0 +1,79 @@
+{
+  "versions": {
+    "v1": {
+      "path": "reports\\LAB6\\model_v1.joblib",
+      "hash": "ac637095fcbcf3030ed8214a9bd4ed0b1e8030ff24c0fd78d0445b8e913ac512",
+      "status": "working",
+      "metrics": {
+        "accuracy": 0.95
+      },
+      "status_history": [
+        {
+          "status": "working",
+          "timestamp": "2026-12-23T09:13:24.773709Z",
+          "reason": "register"
+        },
+        {
+          "status": "working",
+          "timestamp": "2026-12-23T09:13:24.789728Z",
+          "reason": "promote"
+        },
+        {
+          "status": "retired",
+          "timestamp": "2026-12-23T09:13:53.370584Z",
+          "reason": "promoted v2"
+        },
+        {
+          "status": "working",
+          "timestamp": "2026-12-23T09:13:53.387556Z",
+          "reason": "rollback"
+        }
+      ]
+    },
+    "v2": {
+      "path": "reports\\LAB6\\model_v2.joblib",
+      "hash": "88986b3265666e3ce525758e4d563493e9114be43ab5342f595aef5bb78aaecf",
+      "status": "retired",
+      "metrics": {
+        "accuracy": 0.95
+      },
+      "status_history": [
+        {
+          "status": "trial",
+          "timestamp": "2026-12-23T09:13:24.788729Z",
+          "reason": "register"
+        },
+        {
+          "status": "working",
+          "timestamp": "2026-12-23T09:13:53.370584Z",
+          "reason": "promote"
+        },
+        {
+          "status": "retired",
+          "timestamp": "2026-12-23T09:13:53.387556Z",
+          "reason": "rollback to v1"
+        }
+      ]
+    }
+  },
+  "active_version": "v1",
+  "history": [
+    {
+      "action": "promote",
+      "version": "v1",
+      "prev": null,
+      "timestamp": "2026-12-23T09:13:24.789728Z"
+    },
+    {
+      "action": "promote",
+      "version": "v2",
+      "prev": "v1",
+      "timestamp": "2026-12-23T09:13:53.370584Z"
+    },
+    {
+      "action": "rollback",
+      "version": "v1",
+      "timestamp": "2026-12-23T09:13:53.387556Z"
+    }
+  ]
+}
